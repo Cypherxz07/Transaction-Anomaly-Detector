@@ -1,0 +1,7002 @@
+[
+  {
+    "id": 0,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 54.96714153011233
+  },
+  {
+    "id": 1,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 48.61735698828815
+  },
+  {
+    "id": 2,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 56.47688538100692
+  },
+  {
+    "id": 3,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 65.23029856408026
+  },
+  {
+    "id": 4,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 47.658466252766644
+  },
+  {
+    "id": 5,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 47.6586304305082
+  },
+  {
+    "id": 6,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 65.79212815507391
+  },
+  {
+    "id": 7,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 57.67434729152909
+  },
+  {
+    "id": 8,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 45.30525614065048
+  },
+  {
+    "id": 9,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 55.42560043585965
+  },
+  {
+    "id": 10,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 45.365823071875376
+  },
+  {
+    "id": 11,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 45.34270246429743
+  },
+  {
+    "id": 12,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 52.41962271566034
+  },
+  {
+    "id": 13,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 30.86719755342202
+  },
+  {
+    "id": 14,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 32.75082167486967
+  },
+  {
+    "id": 15,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 44.37712470759027
+  },
+  {
+    "id": 16,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 39.87168879665576
+  },
+  {
+    "id": 17,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 53.142473325952736
+  },
+  {
+    "id": 18,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 40.91975924478789
+  },
+  {
+    "id": 19,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 35.87696298664709
+  },
+  {
+    "id": 20,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 64.65648768921554
+  },
+  {
+    "id": 21,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 47.74223699513465
+  },
+  {
+    "id": 22,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 50.67528204687924
+  },
+  {
+    "id": 23,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 35.75251813786544
+  },
+  {
+    "id": 24,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 44.556172754748175
+  },
+  {
+    "id": 25,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 51.10922589709866
+  },
+  {
+    "id": 26,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 38.490064225776976
+  },
+  {
+    "id": 27,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 53.75698018345672
+  },
+  {
+    "id": 28,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 43.99361310081195
+  },
+  {
+    "id": 29,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 47.083062502067236
+  },
+  {
+    "id": 30,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 43.98293387770603
+  },
+  {
+    "id": 31,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 68.52278184508938
+  },
+  {
+    "id": 32,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 49.86502775262066
+  },
+  {
+    "id": 33,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 39.422890710440996
+  },
+  {
+    "id": 34,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 58.225449121031886
+  },
+  {
+    "id": 35,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 37.791563500289776
+  },
+  {
+    "id": 36,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 52.08863595004755
+  },
+  {
+    "id": 37,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 30.403298761202244
+  },
+  {
+    "id": 38,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 36.71813951101569
+  },
+  {
+    "id": 39,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 51.96861235869123
+  },
+  {
+    "id": 40,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 393.6890963350536
+  },
+  {
+    "id": 41,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 51.7136828118997
+  },
+  {
+    "id": 42,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 48.843517176117594
+  },
+  {
+    "id": 43,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 46.98896304410711
+  },
+  {
+    "id": 44,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 35.214780096325725
+  },
+  {
+    "id": 45,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 42.801557916052914
+  },
+  {
+    "id": 46,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 45.393612290402125
+  },
+  {
+    "id": 47,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 60.57122226218915
+  },
+  {
+    "id": 48,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 53.43618289568462
+  },
+  {
+    "id": 49,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 32.36959844637266
+  },
+  {
+    "id": 50,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 53.24083969394795
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 46.149177195836835
+  },
+  {
+    "id": 52,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 43.23077999694041
+  },
+  {
+    "id": 53,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 56.11676288840868
+  },
+  {
+    "id": 54,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 60.30999522495951
+  },
+  {
+    "id": 55,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 59.31280119116199
+  },
+  {
+    "id": 56,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 41.607824767773614
+  },
+  {
+    "id": 57,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 46.907876241487855
+  },
+  {
+    "id": 58,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 53.31263431403564
+  },
+  {
+    "id": 59,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 59.75545127122359
+  },
+  {
+    "id": 60,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 45.2082576215471
+  },
+  {
+    "id": 61,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 48.14341023336183
+  },
+  {
+    "id": 62,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 38.93665025993972
+  },
+  {
+    "id": 63,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 38.037933759193294
+  },
+  {
+    "id": 64,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 58.125258223941984
+  },
+  {
+    "id": 65,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 63.56240028570823
+  },
+  {
+    "id": 66,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 49.27989878419666
+  },
+  {
+    "id": 67,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 60.03532897892024
+  },
+  {
+    "id": 68,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 53.61636025047634
+  },
+  {
+    "id": 69,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 43.54880245394876
+  },
+  {
+    "id": 70,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 53.61395605508414
+  },
+  {
+    "id": 71,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 65.38036566465969
+  },
+  {
+    "id": 72,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 49.64173960890049
+  },
+  {
+    "id": 73,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 65.64643655814007
+  },
+  {
+    "id": 74,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 23.802548959102555
+  },
+  {
+    "id": 75,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 58.21902504375224
+  },
+  {
+    "id": 76,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 50.870470682381715
+  },
+  {
+    "id": 77,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 47.009926495341325
+  },
+  {
+    "id": 78,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 50.91760776535502
+  },
+  {
+    "id": 79,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 30.124310853991073
+  },
+  {
+    "id": 80,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 474.15992797928317
+  },
+  {
+    "id": 81,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 53.57112571511746
+  },
+  {
+    "id": 82,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 64.77894044741517
+  },
+  {
+    "id": 83,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 44.81729781726352
+  },
+  {
+    "id": 84,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 41.91506397106812
+  },
+  {
+    "id": 85,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 44.982429564154636
+  },
+  {
+    "id": 86,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 59.15402117702074
+  },
+  {
+    "id": 87,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 53.287511096596845
+  },
+  {
+    "id": 88,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 44.70239796232961
+  },
+  {
+    "id": 89,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 55.13267433113356
+  },
+  {
+    "id": 90,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 50.9707754934804
+  },
+  {
+    "id": 91,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 59.68644990532889
+  },
+  {
+    "id": 92,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 42.979469061226474
+  },
+  {
+    "id": 93,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 46.723378534022316
+  },
+  {
+    "id": 94,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 46.078918468678424
+  },
+  {
+    "id": 95,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 35.364850518678814
+  },
+  {
+    "id": 96,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 52.96120277064576
+  },
+  {
+    "id": 97,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 52.610552721798896
+  },
+  {
+    "id": 98,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 50.05113456642461
+  },
+  {
+    "id": 99,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 47.65412866624853
+  },
+  {
+    "id": 100,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 35.84629257949586
+  },
+  {
+    "id": 101,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 45.79354677234641
+  },
+  {
+    "id": 102,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 46.572854834732304
+  },
+  {
+    "id": 103,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 41.97722730778381
+  },
+  {
+    "id": 104,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 48.387142883339905
+  },
+  {
+    "id": 105,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 54.040508568145384
+  },
+  {
+    "id": 106,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 68.8618590121053
+  },
+  {
+    "id": 107,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 51.74577812831839
+  },
+  {
+    "id": 108,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 52.57550390722764
+  },
+  {
+    "id": 109,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 49.25554084233833
+  },
+  {
+    "id": 110,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 30.812287847009586
+  },
+  {
+    "id": 111,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 49.73486124550783
+  },
+  {
+    "id": 112,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 50.60230209941027
+  },
+  {
+    "id": 113,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 74.63242112485287
+  },
+  {
+    "id": 114,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 48.076390352188774
+  },
+  {
+    "id": 115,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 53.015473423336125
+  },
+  {
+    "id": 116,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 49.65288230294757
+  },
+  {
+    "id": 117,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 38.31321962380468
+  },
+  {
+    "id": 118,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 61.42822814515021
+  },
+  {
+    "id": 119,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 57.519330326867745
+  },
+  {
+    "id": 120,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 57.910319470430466
+  },
+  {
+    "id": 121,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 40.906125452052606
+  },
+  {
+    "id": 122,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 64.02794310936099
+  },
+  {
+    "id": 123,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 35.98148937207719
+  },
+  {
+    "id": 124,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 55.868570938002705
+  },
+  {
+    "id": 125,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 71.90455625809979
+  },
+  {
+    "id": 126,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 40.09463674869312
+  },
+  {
+    "id": 127,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 44.33702270397228
+  },
+  {
+    "id": 128,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 50.99651365087641
+  },
+  {
+    "id": 129,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 44.96524345883801
+  },
+  {
+    "id": 130,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 34.493365689338674
+  },
+  {
+    "id": 131,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 50.68562974806027
+  },
+  {
+    "id": 132,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 39.37696286273895
+  },
+  {
+    "id": 133,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 54.73592430635182
+  },
+  {
+    "id": 134,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 40.80575765766197
+  },
+  {
+    "id": 135,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 65.4993440501754
+  },
+  {
+    "id": 136,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 42.16746707663763
+  },
+  {
+    "id": 137,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 46.77938483794324
+  },
+  {
+    "id": 138,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 58.135172173696695
+  },
+  {
+    "id": 139,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 37.69135683566045
+  },
+  {
+    "id": 140,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 52.27459934604129
+  },
+  {
+    "id": 141,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 63.07142754282428
+  },
+  {
+    "id": 142,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 33.92516765438772
+  },
+  {
+    "id": 143,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 51.84633858532304
+  },
+  {
+    "id": 144,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 52.598827942484235
+  },
+  {
+    "id": 145,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 57.8182287177731
+  },
+  {
+    "id": 146,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 37.63049289121918
+  },
+  {
+    "id": 147,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 36.795433869157236
+  },
+  {
+    "id": 148,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 55.21941565616898
+  },
+  {
+    "id": 149,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 52.96984673233186
+  },
+  {
+    "id": 150,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 52.504928503458764
+  },
+  {
+    "id": 151,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 53.46448209496975
+  },
+  {
+    "id": 152,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 43.19975278421509
+  },
+  {
+    "id": 153,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 52.322536971610035
+  },
+  {
+    "id": 154,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 52.93072473298681
+  },
+  {
+    "id": 155,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 42.85648581973632
+  },
+  {
+    "id": 156,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 68.65774511144757
+  },
+  {
+    "id": 157,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 54.73832920911788
+  },
+  {
+    "id": 158,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 38.08696502797351
+  },
+  {
+    "id": 159,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 56.5655360863383
+  },
+  {
+    "id": 160,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 40.253183297726785
+  },
+  {
+    "id": 161,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 57.87084603742452
+  },
+  {
+    "id": 162,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 61.58595579007404
+  },
+  {
+    "id": 163,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 41.7931768164829
+  },
+  {
+    "id": 164,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 59.63376129244322
+  },
+  {
+    "id": 165,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 54.12780926936498
+  },
+  {
+    "id": 166,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 58.2206015999449
+  },
+  {
+    "id": 167,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 68.96792982653947
+  },
+  {
+    "id": 168,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 47.54611883997129
+  },
+  {
+    "id": 169,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 42.4626383564251
+  },
+  {
+    "id": 170,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 41.10485570374477
+  },
+  {
+    "id": 171,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 41.841897150345616
+  },
+  {
+    "id": 172,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 49.228982905858956
+  },
+  {
+    "id": 173,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 53.41151974816644
+  },
+  {
+    "id": 174,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 52.766907993300194
+  },
+  {
+    "id": 175,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 58.27183249036024
+  },
+  {
+    "id": 176,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 50.13001891877907
+  },
+  {
+    "id": 177,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 64.53534077157317
+  },
+  {
+    "id": 178,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 47.35343166762044
+  },
+  {
+    "id": 179,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 77.20169166589619
+  },
+  {
+    "id": 180,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 56.25667347765006
+  },
+  {
+    "id": 181,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 578.6969565554996
+  },
+  {
+    "id": 182,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 39.29107501938888
+  },
+  {
+    "id": 183,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 54.824724152431855
+  },
+  {
+    "id": 184,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 47.76537214674149
+  },
+  {
+    "id": 185,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 57.14000494092092
+  },
+  {
+    "id": 186,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 54.73237624573545
+  },
+  {
+    "id": 187,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 49.271710873431275
+  },
+  {
+    "id": 188,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 41.532062819315954
+  },
+  {
+    "id": 189,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 34.851527753141355
+  },
+  {
+    "id": 190,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 45.53485047932979
+  },
+  {
+    "id": 191,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 58.56398794323472
+  },
+  {
+    "id": 192,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 52.14093744130204
+  },
+  {
+    "id": 193,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 37.542612212880115
+  },
+  {
+    "id": 194,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 51.73180925851182
+  },
+  {
+    "id": 195,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 53.85317379728837
+  },
+  {
+    "id": 196,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 41.16142563798867
+  },
+  {
+    "id": 197,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 51.53725105945528
+  },
+  {
+    "id": 198,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 592.6720997771524
+  },
+  {
+    "id": 199,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 38.57029702169377
+  },
+  {
+    "id": 200,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 53.577873603482836
+  },
+  {
+    "id": 201,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 55.60784526368234
+  },
+  {
+    "id": 202,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 60.830512431752766
+  },
+  {
+    "id": 203,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 60.53802052034903
+  },
+  {
+    "id": 204,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 36.22330632042909
+  },
+  {
+    "id": 205,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 40.62174960084877
+  },
+  {
+    "id": 206,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 55.1503526720866
+  },
+  {
+    "id": 207,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 55.13785950912209
+  },
+  {
+    "id": 208,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 55.150476863060476
+  },
+  {
+    "id": 209,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 88.52731490654722
+  },
+  {
+    "id": 210,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 55.70890510693167
+  },
+  {
+    "id": 211,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 61.35565640180599
+  },
+  {
+    "id": 212,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 59.54001763493203
+  },
+  {
+    "id": 213,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 56.51391251305798
+  },
+  {
+    "id": 214,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 46.84730755359654
+  },
+  {
+    "id": 215,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 57.589692204932675
+  },
+  {
+    "id": 216,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 42.27174785462428
+  },
+  {
+    "id": 217,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 47.63181393259991
+  },
+  {
+    "id": 218,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 45.14636452170897
+  },
+  {
+    "id": 219,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 50.81874139386323
+  },
+  {
+    "id": 220,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 73.14658566673509
+  },
+  {
+    "id": 221,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 31.32734807408252
+  },
+  {
+    "id": 222,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 56.86260190374514
+  },
+  {
+    "id": 223,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 33.87284128810349
+  },
+  {
+    "id": 224,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 45.280681342105666
+  },
+  {
+    "id": 225,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 60.889505969673664
+  },
+  {
+    "id": 226,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 50.64280019095463
+  },
+  {
+    "id": 227,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 39.22255222070694
+  },
+  {
+    "id": 228,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 42.84696290740032
+  },
+  {
+    "id": 229,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 56.79597748934676
+  },
+  {
+    "id": 230,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 42.69633368282864
+  },
+  {
+    "id": 231,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 52.16458589581975
+  },
+  {
+    "id": 232,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 50.45571839903814
+  },
+  {
+    "id": 233,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 43.483996523941826
+  },
+  {
+    "id": 234,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 71.43944089325325
+  },
+  {
+    "id": 235,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 56.33919022318011
+  },
+  {
+    "id": 236,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 29.74857413342393
+  },
+  {
+    "id": 237,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 51.86454314769428
+  },
+  {
+    "id": 238,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 43.38213535231612
+  },
+  {
+    "id": 239,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 58.52433334796224
+  },
+  {
+    "id": 240,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 42.07479261567299
+  },
+  {
+    "id": 241,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 48.85263558533101
+  },
+  {
+    "id": 242,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 55.049872789804574
+  },
+  {
+    "id": 243,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 58.657551941701215
+  },
+  {
+    "id": 244,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 37.997035929442234
+  },
+  {
+    "id": 245,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 46.654987641590516
+  },
+  {
+    "id": 246,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 45.25054688839044
+  },
+  {
+    "id": 247,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 43.46670767426288
+  },
+  {
+    "id": 248,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 67.65454240281096
+  },
+  {
+    "id": 249,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 54.049817109609556
+  },
+  {
+    "id": 250,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 37.391160456649544
+  },
+  {
+    "id": 251,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 59.17861947054776
+  },
+  {
+    "id": 252,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 71.22156197012633
+  },
+  {
+    "id": 253,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 60.32465260551147
+  },
+  {
+    "id": 254,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 34.80630034045987
+  },
+  {
+    "id": 255,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 45.15765927133749
+  },
+  {
+    "id": 256,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 62.669111491866225
+  },
+  {
+    "id": 257,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 42.92330534381219
+  },
+  {
+    "id": 258,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 54.43819428146229
+  },
+  {
+    "id": 259,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 57.74634053429337
+  },
+  {
+    "id": 260,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 40.730695284219166
+  },
+  {
+    "id": 261,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 49.404746439382
+  },
+  {
+    "id": 262,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 17.58732659930927
+  },
+  {
+    "id": 263,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 39.756123586657104
+  },
+  {
+    "id": 264,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 47.4743184860684
+  },
+  {
+    "id": 265,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 37.52216818035151
+  },
+  {
+    "id": 266,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 66.32411303931636
+  },
+  {
+    "id": 267,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 35.69858622039367
+  },
+  {
+    "id": 268,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 45.599555133030165
+  },
+  {
+    "id": 269,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 51.30740577286091
+  },
+  {
+    "id": 270,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 64.41273289066116
+  },
+  {
+    "id": 271,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 35.6413784882056
+  },
+  {
+    "id": 272,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 61.63163752154959
+  },
+  {
+    "id": 273,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 50.10233061019587
+  },
+  {
+    "id": 274,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 40.18491348952049
+  },
+  {
+    "id": 275,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 54.62103474263271
+  },
+  {
+    "id": 276,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 51.9905969557347
+  },
+  {
+    "id": 277,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 43.99783122841205
+  },
+  {
+    "id": 278,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 50.69802084990019
+  },
+  {
+    "id": 279,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 46.1468640313824
+  },
+  {
+    "id": 280,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 51.13517345251248
+  },
+  {
+    "id": 281,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 56.62130674521047
+  },
+  {
+    "id": 282,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 65.86016816145352
+  },
+  {
+    "id": 283,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 37.62184501173151
+  },
+  {
+    "id": 284,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 71.33033374656267
+  },
+  {
+    "id": 285,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 30.479122004774982
+  },
+  {
+    "id": 286,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 48.482149049644164
+  },
+  {
+    "id": 287,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 55.883172064845766
+  },
+  {
+    "id": 288,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 52.809918677350325
+  },
+  {
+    "id": 289,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 43.77300480179406
+  },
+  {
+    "id": 290,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 47.918777496427246
+  },
+  {
+    "id": 291,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 45.06999065341167
+  },
+  {
+    "id": 292,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 44.106352430557884
+  },
+  {
+    "id": 293,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 58.496020970210246
+  },
+  {
+    "id": 294,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 53.57015485965047
+  },
+  {
+    "id": 295,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 43.070904047393455
+  },
+  {
+    "id": 296,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 58.995998754332504
+  },
+  {
+    "id": 297,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 53.072995208766095
+  },
+  {
+    "id": 298,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 58.1286211883896
+  },
+  {
+    "id": 299,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 56.29628841923612
+  },
+  {
+    "id": 300,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 41.710049890779274
+  },
+  {
+    "id": 301,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 44.39818959803031
+  },
+  {
+    "id": 302,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 57.472936051232615
+  },
+  {
+    "id": 303,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 56.10370265433465
+  },
+  {
+    "id": 304,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 49.79098406035852
+  },
+  {
+    "id": 305,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 51.17327383308782
+  },
+  {
+    "id": 306,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 62.77664895788425
+  },
+  {
+    "id": 307,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 44.0842861116417
+  },
+  {
+    "id": 308,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 55.470973811700375
+  },
+  {
+    "id": 309,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 47.97807347566106
+  },
+  {
+    "id": 310,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 47.8231879677278
+  },
+  {
+    "id": 311,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 60.9877685198719
+  },
+  {
+    "id": 312,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 58.2541634898803
+  },
+  {
+    "id": 313,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 58.135096360006386
+  },
+  {
+    "id": 314,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 63.05478807154329
+  },
+  {
+    "id": 315,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 50.21003841632759
+  },
+  {
+    "id": 316,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 56.81952971294964
+  },
+  {
+    "id": 317,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 46.89733243406544
+  },
+  {
+    "id": 318,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 53.24166352488442
+  },
+  {
+    "id": 319,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 48.698569456323156
+  },
+  {
+    "id": 320,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 50.96995964992718
+  },
+  {
+    "id": 321,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 55.95157025436914
+  },
+  {
+    "id": 322,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 41.81779316766527
+  },
+  {
+    "id": 323,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 70.9238727568546
+  },
+  {
+    "id": 324,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 39.93982618500298
+  },
+  {
+    "id": 325,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 37.85811387212268
+  },
+  {
+    "id": 326,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 61.581108735000676
+  },
+  {
+    "id": 327,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 57.91662693962936
+  },
+  {
+    "id": 328,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 56.24119817052155
+  },
+  {
+    "id": 329,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 56.2834550926428
+  },
+  {
+    "id": 330,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 49.87753227153085
+  },
+  {
+    "id": 331,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 41.02745628514168
+  },
+  {
+    "id": 332,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 410.8866991398514
+  },
+  {
+    "id": 333,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 43.22838288487888
+  },
+  {
+    "id": 334,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 59.75119733417751
+  },
+  {
+    "id": 335,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 48.52942618497861
+  },
+  {
+    "id": 336,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 41.745028032074885
+  },
+  {
+    "id": 337,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 46.78614158347007
+  },
+  {
+    "id": 338,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 54.12931454275624
+  },
+  {
+    "id": 339,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 44.36275447196025
+  },
+  {
+    "id": 340,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 41.77779604433569
+  },
+  {
+    "id": 341,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 52.436872114919126
+  },
+  {
+    "id": 342,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 52.44966571108723
+  },
+  {
+    "id": 343,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 44.9305682462887
+  },
+  {
+    "id": 344,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 45.289616943816775
+  },
+  {
+    "id": 345,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 52.32049937357636
+  },
+  {
+    "id": 346,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 35.51915658502676
+  },
+  {
+    "id": 347,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 35.92536225623445
+  },
+  {
+    "id": 348,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 42.81555778747564
+  },
+  {
+    "id": 349,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 47.86552848288153
+  },
+  {
+    "id": 350,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 53.10907565598005
+  },
+  {
+    "id": 351,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 64.75356216949552
+  },
+  {
+    "id": 352,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 58.576596232020194
+  },
+  {
+    "id": 353,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 48.40061470036573
+  },
+  {
+    "id": 354,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 49.80983792097311
+  },
+  {
+    "id": 355,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 39.97470635362191
+  },
+  {
+    "id": 356,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 49.8148686400761
+  },
+  {
+    "id": 357,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 47.11341361079862
+  },
+  {
+    "id": 358,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 53.227185603380896
+  },
+  {
+    "id": 359,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 41.727690564476774
+  },
+  {
+    "id": 360,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 55.193465142411725
+  },
+  {
+    "id": 361,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 65.32738913002578
+  },
+  {
+    "id": 362,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 48.91239851543143
+  },
+  {
+    "id": 363,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 54.01711722098941
+  },
+  {
+    "id": 364,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 56.90143991711113
+  },
+  {
+    "id": 365,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 45.987795281141636
+  },
+  {
+    "id": 366,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 52.24092481810417
+  },
+  {
+    "id": 367,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 50.12592400781795
+  },
+  {
+    "id": 368,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 50.97676098548832
+  },
+  {
+    "id": 369,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 42.26990216144534
+  },
+  {
+    "id": 370,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 50.245101742589426
+  },
+  {
+    "id": 371,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 54.979982912454496
+  },
+  {
+    "id": 372,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 64.51143607795042
+  },
+  {
+    "id": 373,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 59.59270826085207
+  },
+  {
+    "id": 374,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 71.53182457511556
+  },
+  {
+    "id": 375,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 42.326524371119504
+  },
+  {
+    "id": 376,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 58.723206367206785
+  },
+  {
+    "id": 377,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 51.83342005738352
+  },
+  {
+    "id": 378,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 71.89802933217672
+  },
+  {
+    "id": 379,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 41.91701714644849
+  },
+  {
+    "id": 380,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 41.602781578192236
+  },
+  {
+    "id": 381,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 44.00607354555978
+  },
+  {
+    "id": 382,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 28.76104275690193
+  },
+  {
+    "id": 383,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 44.74244978319239
+  },
+  {
+    "id": 384,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 42.40867338446302
+  },
+  {
+    "id": 385,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 51.50393786476208
+  },
+  {
+    "id": 386,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 53.41755975777159
+  },
+  {
+    "id": 387,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 68.76170839215887
+  },
+  {
+    "id": 388,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 59.5042383818605
+  },
+  {
+    "id": 389,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 44.23096344337597
+  },
+  {
+    "id": 390,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 41.01585328651642
+  },
+  {
+    "id": 391,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 54.919191715065054
+  },
+  {
+    "id": 392,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 36.797667929793576
+  },
+  {
+    "id": 393,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 68.31458765854353
+  },
+  {
+    "id": 394,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 61.79440120721287
+  },
+  {
+    "id": 395,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 45.30824347895295
+  },
+  {
+    "id": 396,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 32.868654709091224
+  },
+  {
+    "id": 397,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 63.538723741654124
+  },
+  {
+    "id": 398,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 48.85460154747382
+  },
+  {
+    "id": 399,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 62.378163119734616
+  },
+  {
+    "id": 400,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 34.05572341205633
+  },
+  {
+    "id": 401,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 44.00624977046227
+  },
+  {
+    "id": 402,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 50.05243699718183
+  },
+  {
+    "id": 403,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 50.46980593764742
+  },
+  {
+    "id": 404,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 45.49934528520756
+  },
+  {
+    "id": 405,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 56.228499323474985
+  },
+  {
+    "id": 406,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 39.32379570617405
+  },
+  {
+    "id": 407,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 48.576205149787064
+  },
+  {
+    "id": 408,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 51.20295631711899
+  },
+  {
+    "id": 409,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 55.14438834058749
+  },
+  {
+    "id": 410,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 57.1161487808889
+  },
+  {
+    "id": 411,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 38.75357908162131
+  },
+  {
+    "id": 412,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 34.65885829264378
+  },
+  {
+    "id": 413,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 62.77676821898509
+  },
+  {
+    "id": 414,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 53.323140119795916
+  },
+  {
+    "id": 415,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 42.51513463443446
+  },
+  {
+    "id": 416,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 65.51151975522524
+  },
+  {
+    "id": 417,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 51.156746342928585
+  },
+  {
+    "id": 418,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 61.792971840638266
+  },
+  {
+    "id": 419,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 50.67518481410109
+  },
+  {
+    "id": 420,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 70.60747924881987
+  },
+  {
+    "id": 421,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 67.55340842443204
+  },
+  {
+    "id": 422,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 47.51035851520926
+  },
+  {
+    "id": 423,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 59.71570950954356
+  },
+  {
+    "id": 424,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 56.45375949585147
+  },
+  {
+    "id": 425,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 63.68631557532349
+  },
+  {
+    "id": 426,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 40.35076539419896
+  },
+  {
+    "id": 427,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 56.86051459998439
+  },
+  {
+    "id": 428,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 60.58424486849588
+  },
+  {
+    "id": 429,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 32.41260513576886
+  },
+  {
+    "id": 430,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 38.16741487334225
+  },
+  {
+    "id": 431,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 29.607678222398995
+  },
+  {
+    "id": 432,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 47.305931655554424
+  },
+  {
+    "id": 433,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 57.17542255795962
+  },
+  {
+    "id": 434,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 65.02357052096028
+  },
+  {
+    "id": 435,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 50.74094780419775
+  },
+  {
+    "id": 436,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 66.28615545571292
+  },
+  {
+    "id": 437,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 36.198985417851084
+  },
+  {
+    "id": 438,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 32.96617560644845
+  },
+  {
+    "id": 439,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 49.44452301103381
+  },
+  {
+    "id": 440,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 53.840654489393074
+  },
+  {
+    "id": 441,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 49.67305251905907
+  },
+  {
+    "id": 442,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 29.325578999601234
+  },
+  {
+    "id": 443,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 49.10879960487212
+  },
+  {
+    "id": 444,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 36.95530499495147
+  },
+  {
+    "id": 445,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 56.69672548830039
+  },
+  {
+    "id": 446,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 53.66598246096848
+  },
+  {
+    "id": 447,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 40.60120213672645
+  },
+  {
+    "id": 448,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 44.861330826633065
+  },
+  {
+    "id": 449,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 39.40786478111048
+  },
+  {
+    "id": 450,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 49.37320902726828
+  },
+  {
+    "id": 451,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 59.551423205012384
+  },
+  {
+    "id": 452,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 40.14273953664456
+  },
+  {
+    "id": 453,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 55.040465155178445
+  },
+  {
+    "id": 454,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 44.69742381627559
+  },
+  {
+    "id": 455,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 42.07127167737656
+  },
+  {
+    "id": 456,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 48.929696400454425
+  },
+  {
+    "id": 457,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 39.64757677580626
+  },
+  {
+    "id": 458,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 44.46350694652818
+  },
+  {
+    "id": 459,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 38.021221074111516
+  },
+  {
+    "id": 460,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 69.6472513291639
+  },
+  {
+    "id": 461,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 50.35263551971729
+  },
+  {
+    "id": 462,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 43.00274492007414
+  },
+  {
+    "id": 463,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 52.13979910734222
+  },
+  {
+    "id": 464,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 48.8767195030917
+  },
+  {
+    "id": 465,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 47.79030400466777
+  },
+  {
+    "id": 466,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 511.0956096068043
+  },
+  {
+    "id": 467,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 57.57507710047305
+  },
+  {
+    "id": 468,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 44.69498852389472
+  },
+  {
+    "id": 469,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 44.2418175935532
+  },
+  {
+    "id": 470,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 47.24948302848356
+  },
+  {
+    "id": 471,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 26.98078835264415
+  },
+  {
+    "id": 472,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 34.84808937801448
+  },
+  {
+    "id": 473,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 63.66874267444525
+  },
+  {
+    "id": 474,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 66.44967713501283
+  },
+  {
+    "id": 475,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 47.50963960443622
+  },
+  {
+    "id": 476,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 55.765569630557664
+  },
+  {
+    "id": 477,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 53.112501545435364
+  },
+  {
+    "id": 478,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 80.78880808455239
+  },
+  {
+    "id": 479,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 61.195749114345766
+  },
+  {
+    "id": 480,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 48.72082408519233
+  },
+  {
+    "id": 481,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 40.44459559399574
+  },
+  {
+    "id": 482,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 33.93553679742428
+  },
+  {
+    "id": 483,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 52.03463635867223
+  },
+  {
+    "id": 484,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 42.436492547156966
+  },
+  {
+    "id": 485,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 35.77746290402326
+  },
+  {
+    "id": 486,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 43.534271157574736
+  },
+  {
+    "id": 487,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 39.18451996385605
+  },
+  {
+    "id": 488,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 66.87141635072564
+  },
+  {
+    "id": 489,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 58.816397569494505
+  },
+  {
+    "id": 490,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 49.92027358683383
+  },
+  {
+    "id": 491,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 64.79944138890026
+  },
+  {
+    "id": 492,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 50.77368307647618
+  },
+  {
+    "id": 493,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 41.38715798671736
+  },
+  {
+    "id": 494,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 65.23124077269657
+  },
+  {
+    "id": 495,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 55.38910043684659
+  },
+  {
+    "id": 496,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 39.62753845673544
+  },
+  {
+    "id": 497,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 48.09661321916392
+  },
+  {
+    "id": 498,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 41.24381746615243
+  },
+  {
+    "id": 499,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 36.172002690356635
+  },
+  {
+    "id": 500,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 59.26177547531641
+  },
+  {
+    "id": 501,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 69.0941664047013
+  },
+  {
+    "id": 502,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 36.01432426180859
+  },
+  {
+    "id": 503,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 55.62969236690571
+  },
+  {
+    "id": 504,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 43.49357430878173
+  },
+  {
+    "id": 505,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 548.7359803190384
+  },
+  {
+    "id": 506,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 44.07606075761131
+  },
+  {
+    "id": 507,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 41.36009230320184
+  },
+  {
+    "id": 508,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 50.48521627944827
+  },
+  {
+    "id": 509,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 41.69049883588962
+  },
+  {
+    "id": 510,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 52.704568257798385
+  },
+  {
+    "id": 511,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 49.49761890550863
+  },
+  {
+    "id": 512,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 47.6105195313359
+  },
+  {
+    "id": 513,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 40.92436337958402
+  },
+  {
+    "id": 514,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 44.23228669431667
+  },
+  {
+    "id": 515,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 57.55391225825756
+  },
+  {
+    "id": 516,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 55.009171876243805
+  },
+  {
+    "id": 517,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 40.22444755201449
+  },
+  {
+    "id": 518,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 50.99332305429226
+  },
+  {
+    "id": 519,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 57.51387123371789
+  },
+  {
+    "id": 520,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 33.305947188786284
+  },
+  {
+    "id": 521,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 55.43360192379935
+  },
+  {
+    "id": 522,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 43.37376241054153
+  },
+  {
+    "id": 523,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 55.70598668593159
+  },
+  {
+    "id": 524,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 42.367408434574834
+  },
+  {
+    "id": 525,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 31.95117899335481
+  },
+  {
+    "id": 526,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 33.72457562116837
+  },
+  {
+    "id": 527,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 50.48084946661382
+  },
+  {
+    "id": 528,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 52.59722501721482
+  },
+  {
+    "id": 529,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 40.956833748955916
+  },
+  {
+    "id": 530,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 56.38592458777374
+  },
+  {
+    "id": 531,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 33.3847993773104
+  },
+  {
+    "id": 532,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 49.33920201352684
+  },
+  {
+    "id": 533,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 37.889838002375434
+  },
+  {
+    "id": 534,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 43.48163892197841
+  },
+  {
+    "id": 535,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 50.47398671316414
+  },
+  {
+    "id": 536,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 41.39586634716048
+  },
+  {
+    "id": 537,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 46.154444557701744
+  },
+  {
+    "id": 538,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 60.0629280921444
+  },
+  {
+    "id": 539,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 44.23108130476851
+  },
+  {
+    "id": 540,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 58.35692112065142
+  },
+  {
+    "id": 541,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 483.1203213297855
+  },
+  {
+    "id": 542,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 55.298041779152825
+  },
+  {
+    "id": 543,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 64.41568620657901
+  },
+  {
+    "id": 544,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 25.283554998727105
+  },
+  {
+    "id": 545,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 42.03104744529523
+  },
+  {
+    "id": 546,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 55.7707212718054
+  },
+  {
+    "id": 547,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 47.96954613957007
+  },
+  {
+    "id": 548,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 53.71145873371309
+  },
+  {
+    "id": 549,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 43.960148132841795
+  },
+  {
+    "id": 550,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 50.865897874729
+  },
+  {
+    "id": 551,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 48.44322764607921
+  },
+  {
+    "id": 552,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 61.67782061659807
+  },
+  {
+    "id": 553,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 52.54420843301213
+  },
+  {
+    "id": 554,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 53.37602662075202
+  },
+  {
+    "id": 555,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 45.881230338775325
+  },
+  {
+    "id": 556,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 45.123937759275066
+  },
+  {
+    "id": 557,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 45.67441812180379
+  },
+  {
+    "id": 558,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 53.944521423782966
+  },
+  {
+    "id": 559,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 45.79015519179737
+  },
+  {
+    "id": 560,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 52.89774856896413
+  },
+  {
+    "id": 561,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 70.75400798645438
+  },
+  {
+    "id": 562,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 58.711247034316926
+  },
+  {
+    "id": 563,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 46.73976467832159
+  },
+  {
+    "id": 564,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 62.012139221639444
+  },
+  {
+    "id": 565,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 45.91924626978449
+  },
+  {
+    "id": 566,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 29.61875464822146
+  },
+  {
+    "id": 567,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 39.91913689082596
+  },
+  {
+    "id": 568,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 31.292080789741444
+  },
+  {
+    "id": 569,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 46.48486515958692
+  },
+  {
+    "id": 570,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 50.184183791895514
+  },
+  {
+    "id": 571,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 66.76437312275283
+  },
+  {
+    "id": 572,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 53.269273737641626
+  },
+  {
+    "id": 573,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 47.80899471191136
+  },
+  {
+    "id": 574,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 58.294055811834895
+  },
+  {
+    "id": 575,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 27.88864690992115
+  },
+  {
+    "id": 576,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 52.356145581085656
+  },
+  {
+    "id": 577,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 57.708651938869664
+  },
+  {
+    "id": 578,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 35.214137542201584
+  },
+  {
+    "id": 579,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 61.43754043206929
+  },
+  {
+    "id": 580,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 53.38496407494414
+  },
+  {
+    "id": 581,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 45.847120860991986
+  },
+  {
+    "id": 582,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 56.32781866106285
+  },
+  {
+    "id": 583,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 72.70692857804396
+  },
+  {
+    "id": 584,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 51.81866255058495
+  },
+  {
+    "id": 585,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 52.48220586300336
+  },
+  {
+    "id": 586,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 555.5379347633219
+  },
+  {
+    "id": 587,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 41.50155630535208
+  },
+  {
+    "id": 588,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 58.303358165442454
+  },
+  {
+    "id": 589,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 41.43916174091133
+  },
+  {
+    "id": 590,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 50.715662372193925
+  },
+  {
+    "id": 591,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 45.223425532348834
+  },
+  {
+    "id": 592,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 54.78979825746392
+  },
+  {
+    "id": 593,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 53.33662105286948
+  },
+  {
+    "id": 594,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 60.375399442578995
+  },
+  {
+    "id": 595,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 44.89983601145253
+  },
+  {
+    "id": 596,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 47.30125064706629
+  },
+  {
+    "id": 597,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 40.21236284217693
+  },
+  {
+    "id": 598,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 45.55706739923888
+  },
+  {
+    "id": 599,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 53.77300493044852
+  },
+  {
+    "id": 600,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 57.56988616645352
+  },
+  {
+    "id": 601,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 40.77834675822375
+  },
+  {
+    "id": 602,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 58.6960592010566
+  },
+  {
+    "id": 603,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 63.55637858804951
+  },
+  {
+    "id": 604,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 54.13434903223701
+  },
+  {
+    "id": 605,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 68.76795812558066
+  },
+  {
+    "id": 606,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 42.26210800896427
+  },
+  {
+    "id": 607,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 37.55345296688583
+  },
+  {
+    "id": 608,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 32.212797510957216
+  },
+  {
+    "id": 609,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 64.96044311489183
+  },
+  {
+    "id": 610,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 56.54365656354058
+  },
+  {
+    "id": 611,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 49.44415329089545
+  },
+  {
+    "id": 612,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 52.799686263198204
+  },
+  {
+    "id": 613,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 38.74510952701623
+  },
+  {
+    "id": 614,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 74.45751979616827
+  },
+  {
+    "id": 615,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 51.292211819752275
+  },
+  {
+    "id": 616,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 51.09394794604893
+  },
+  {
+    "id": 617,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 57.25766623898692
+  },
+  {
+    "id": 618,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 54.810092317367136
+  },
+  {
+    "id": 619,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 52.23884024279131
+  },
+  {
+    "id": 620,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 42.09525544554688
+  },
+  {
+    "id": 621,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 54.714683571359956
+  },
+  {
+    "id": 622,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 68.82024496475034
+  },
+  {
+    "id": 623,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 63.454200461549775
+  },
+  {
+    "id": 624,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 65.93186626639397
+  },
+  {
+    "id": 625,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 44.88784323568815
+  },
+  {
+    "id": 626,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 40.10395179741419
+  },
+  {
+    "id": 627,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 48.74213079900352
+  },
+  {
+    "id": 628,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 50.557249122886944
+  },
+  {
+    "id": 629,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 60.94191518470949
+  },
+  {
+    "id": 630,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 33.07535370285181
+  },
+  {
+    "id": 631,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 65.29550319460614
+  },
+  {
+    "id": 632,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 48.419921014210104
+  },
+  {
+    "id": 633,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 45.7311893005258
+  },
+  {
+    "id": 634,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 39.87895624739832
+  },
+  {
+    "id": 635,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 33.451433281342304
+  },
+  {
+    "id": 636,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 58.231705839619146
+  },
+  {
+    "id": 637,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 50.73317967188404
+  },
+  {
+    "id": 638,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 37.10039100258946
+  },
+  {
+    "id": 639,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 37.04921227936384
+  },
+  {
+    "id": 640,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 46.64215300709872
+  },
+  {
+    "id": 641,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 66.69021525289392
+  },
+  {
+    "id": 642,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 47.40408648636395
+  },
+  {
+    "id": 643,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 34.96857046881894
+  },
+  {
+    "id": 644,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 47.54256935914056
+  },
+  {
+    "id": 645,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 47.27276430252329
+  },
+  {
+    "id": 646,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 23.031133570584284
+  },
+  {
+    "id": 647,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 49.45705133482188
+  },
+  {
+    "id": 648,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 47.69065469791322
+  },
+  {
+    "id": 649,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 56.96206364813418
+  },
+  {
+    "id": 650,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 68.48956094945345
+  },
+  {
+    "id": 651,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 61.26565029547757
+  },
+  {
+    "id": 652,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 47.31111309445169
+  },
+  {
+    "id": 653,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 38.934740912583294
+  },
+  {
+    "id": 654,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 75.7335980324986
+  },
+  {
+    "id": 655,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 50.59218434014488
+  },
+  {
+    "id": 656,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 50.13929291912946
+  },
+  {
+    "id": 657,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 49.758749128899964
+  },
+  {
+    "id": 658,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 51.98084760767855
+  },
+  {
+    "id": 659,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 48.556395880760576
+  },
+  {
+    "id": 660,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 44.26337993119763
+  },
+  {
+    "id": 661,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 44.53141058759608
+  },
+  {
+    "id": 662,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 49.672467297840015
+  },
+  {
+    "id": 663,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 44.56575228866235
+  },
+  {
+    "id": 664,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 42.871542173228356
+  },
+  {
+    "id": 665,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 51.064302276918966
+  },
+  {
+    "id": 666,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 47.450227825791444
+  },
+  {
+    "id": 667,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 65.0399298858269
+  },
+  {
+    "id": 668,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 23.490301916069882
+  },
+  {
+    "id": 669,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 60.91506851922462
+  },
+  {
+    "id": 670,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 62.46085192497629
+  },
+  {
+    "id": 671,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 29.266097675918505
+  },
+  {
+    "id": 672,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 46.573124059196516
+  },
+  {
+    "id": 673,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 46.28559134004209
+  },
+  {
+    "id": 674,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 35.924883052821784
+  },
+  {
+    "id": 675,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 42.22183312409125
+  },
+  {
+    "id": 676,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 38.894241545341714
+  },
+  {
+    "id": 677,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 67.52270443423623
+  },
+  {
+    "id": 678,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 59.35678393147461
+  },
+  {
+    "id": 679,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 62.71555094994159
+  },
+  {
+    "id": 680,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 57.21672064043235
+  },
+  {
+    "id": 681,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 38.70948228782771
+  },
+  {
+    "id": 682,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 44.75479733720226
+  },
+  {
+    "id": 683,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 54.89374561227918
+  },
+  {
+    "id": 684,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 37.778721911080545
+  },
+  {
+    "id": 685,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 57.12998430172388
+  },
+  {
+    "id": 686,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 47.59674601841865
+  },
+  {
+    "id": 687,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 46.251791924504026
+  },
+  {
+    "id": 688,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 57.10959968203491
+  },
+  {
+    "id": 689,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 54.4426331148604
+  },
+  {
+    "id": 690,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 46.3903383418092
+  },
+  {
+    "id": 691,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 61.59329803364248
+  },
+  {
+    "id": 692,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 39.189366724001026
+  },
+  {
+    "id": 693,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 56.15935606944264
+  },
+  {
+    "id": 694,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 55.93101257968384
+  },
+  {
+    "id": 695,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 46.904535606860094
+  },
+  {
+    "id": 696,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 53.26133022242118
+  },
+  {
+    "id": 697,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 37.488864236146966
+  },
+  {
+    "id": 698,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 59.24027019206901
+  },
+  {
+    "id": 699,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 48.15097863557011
+  },
+  {
+    "id": 700,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 44.772769794809605
+  },
+  {
+    "id": 701,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 60.49009225836889
+  },
+  {
+    "id": 702,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 42.95656309457241
+  },
+  {
+    "id": 703,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 35.91538703636441
+  },
+  {
+    "id": 704,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 34.433708264760966
+  },
+  {
+    "id": 705,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 56.06009951345639
+  },
+  {
+    "id": 706,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 37.19570647503717
+  },
+  {
+    "id": 707,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 67.54794181984364
+  },
+  {
+    "id": 708,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 29.18070592116278
+  },
+  {
+    "id": 709,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 66.96456368290038
+  },
+  {
+    "id": 710,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 52.11017467202618
+  },
+  {
+    "id": 711,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 49.032868881296075
+  },
+  {
+    "id": 712,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 44.550809131910505
+  },
+  {
+    "id": 713,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 53.991361143520706
+  },
+  {
+    "id": 714,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 49.62365297575152
+  },
+  {
+    "id": 715,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 61.03301882016521
+  },
+  {
+    "id": 716,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 51.142276486620396
+  },
+  {
+    "id": 717,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 51.50301761461878
+  },
+  {
+    "id": 718,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 46.36387787786144
+  },
+  {
+    "id": 719,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 49.43054376278933
+  },
+  {
+    "id": 720,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 53.07801768892059
+  },
+  {
+    "id": 721,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 32.89831607343375
+  },
+  {
+    "id": 722,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 36.518145778942866
+  },
+  {
+    "id": 723,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 57.43264094022715
+  },
+  {
+    "id": 724,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 51.708654381279416
+  },
+  {
+    "id": 725,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 48.16016663647321
+  },
+  {
+    "id": 726,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 50.184339330653934
+  },
+  {
+    "id": 727,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 53.47581705361671
+  },
+  {
+    "id": 728,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 44.60240319690639
+  },
+  {
+    "id": 729,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 42.216952745976876
+  },
+  {
+    "id": 730,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 51.958452550976816
+  },
+  {
+    "id": 731,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 40.21627222384968
+  },
+  {
+    "id": 732,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 54.082527557144715
+  },
+  {
+    "id": 733,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 32.9741639576216
+  },
+  {
+    "id": 734,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 60.29155637325644
+  },
+  {
+    "id": 735,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 54.72597482413043
+  },
+  {
+    "id": 736,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 52.56029734313876
+  },
+  {
+    "id": 737,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 59.82690983945514
+  },
+  {
+    "id": 738,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 66.65474444462576
+  },
+  {
+    "id": 739,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 60.1437006501813
+  },
+  {
+    "id": 740,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 31.591257686683548
+  },
+  {
+    "id": 741,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 37.204230332642986
+  },
+  {
+    "id": 742,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 43.75181422304321
+  },
+  {
+    "id": 743,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 50.26091050210834
+  },
+  {
+    "id": 744,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 55.17659020469123
+  },
+  {
+    "id": 745,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 42.742561868465344
+  },
+  {
+    "id": 746,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 51.86766764477078
+  },
+  {
+    "id": 747,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 42.44617067646678
+  },
+  {
+    "id": 748,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 43.884821970080516
+  },
+  {
+    "id": 749,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 35.93338903151778
+  },
+  {
+    "id": 750,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 40.76766753889096
+  },
+  {
+    "id": 751,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 36.48315394383666
+  },
+  {
+    "id": 752,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 40.241267470226674
+  },
+  {
+    "id": 753,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 60.536417966078396
+  },
+  {
+    "id": 754,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 40.50601111168057
+  },
+  {
+    "id": 755,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 76.32382064837391
+  },
+  {
+    "id": 756,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 54.93317900880889
+  },
+  {
+    "id": 757,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 51.84836123694874
+  },
+  {
+    "id": 758,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 41.41642219818787
+  },
+  {
+    "id": 759,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 57.003098794089915
+  },
+  {
+    "id": 760,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 44.24362173762226
+  },
+  {
+    "id": 761,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 51.220098146453616
+  },
+  {
+    "id": 762,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 75.60084538268795
+  },
+  {
+    "id": 763,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 49.0394010027535
+  },
+  {
+    "id": 764,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 61.49273326285676
+  },
+  {
+    "id": 765,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 42.96823574874112
+  },
+  {
+    "id": 766,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 49.65011509503038
+  },
+  {
+    "id": 767,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 67.7080063563551
+  },
+  {
+    "id": 768,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 43.730329422122324
+  },
+  {
+    "id": 769,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 68.12448557996929
+  },
+  {
+    "id": 770,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 57.07751935455475
+  },
+  {
+    "id": 771,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 44.37533224105732
+  },
+  {
+    "id": 772,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 56.32407739055521
+  },
+  {
+    "id": 773,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 59.7255444962673
+  },
+  {
+    "id": 774,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 56.21809962217196
+  },
+  {
+    "id": 775,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 34.297752801095434
+  },
+  {
+    "id": 776,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 42.728628241751316
+  },
+  {
+    "id": 777,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 47.52481364448495
+  },
+  {
+    "id": 778,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 49.25566570899954
+  },
+  {
+    "id": 779,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 56.206720975506784
+  },
+  {
+    "id": 780,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 51.777010009332535
+  },
+  {
+    "id": 781,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 36.64655641289899
+  },
+  {
+    "id": 782,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 53.801978510059634
+  },
+  {
+    "id": 783,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 56.10585745283823
+  },
+  {
+    "id": 784,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 55.5979044793104
+  },
+  {
+    "id": 785,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 60.807807255546216
+  },
+  {
+    "id": 786,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 58.33922154548904
+  },
+  {
+    "id": 787,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 54.59180079228437
+  },
+  {
+    "id": 788,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 49.29834288541353
+  },
+  {
+    "id": 789,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 33.39039066484008
+  },
+  {
+    "id": 790,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 54.296182191325855
+  },
+  {
+    "id": 791,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 52.076876871631114
+  },
+  {
+    "id": 792,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 52.715788371953735
+  },
+  {
+    "id": 793,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 37.232514241796906
+  },
+  {
+    "id": 794,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 39.189434595917376
+  },
+  {
+    "id": 795,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 60.53152853332904
+  },
+  {
+    "id": 796,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 49.60444846143345
+  },
+  {
+    "id": 797,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 56.81500697372624
+  },
+  {
+    "id": 798,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 50.28318376130461
+  },
+  {
+    "id": 799,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 50.297561394957455
+  },
+  {
+    "id": 800,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 59.382838059759976
+  },
+  {
+    "id": 801,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 44.83955271782626
+  },
+  {
+    "id": 802,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 50.96120776940983
+  },
+  {
+    "id": 803,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 45.377247112949576
+  },
+  {
+    "id": 804,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 45.65503772567684
+  },
+  {
+    "id": 805,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 46.908278765313604
+  },
+  {
+    "id": 806,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 52.22133771633713
+  },
+  {
+    "id": 807,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 45.212513783365225
+  },
+  {
+    "id": 808,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 62.55756125573521
+  },
+  {
+    "id": 809,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 41.05392697780496
+  },
+  {
+    "id": 810,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 48.13128355838641
+  },
+  {
+    "id": 811,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 45.60268941725825
+  },
+  {
+    "id": 812,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 64.46977884353733
+  },
+  {
+    "id": 813,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 51.965547765115744
+  },
+  {
+    "id": 814,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 60.31844539468635
+  },
+  {
+    "id": 815,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 35.14439626963028
+  },
+  {
+    "id": 816,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 52.67050265869259
+  },
+  {
+    "id": 817,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 58.89630795623437
+  },
+  {
+    "id": 818,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 50.82283989275424
+  },
+  {
+    "id": 819,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 60.654803750653514
+  },
+  {
+    "id": 820,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 44.82711549899628
+  },
+  {
+    "id": 821,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 64.0934744018558
+  },
+  {
+    "id": 822,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 72.9889812361925
+  },
+  {
+    "id": 823,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 46.37161439560341
+  },
+  {
+    "id": 824,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 45.54497478599228
+  },
+  {
+    "id": 825,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 64.533844771177
+  },
+  {
+    "id": 826,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 65.79572145730712
+  },
+  {
+    "id": 827,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 44.771399728467316
+  },
+  {
+    "id": 828,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 45.798131829041424
+  },
+  {
+    "id": 829,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 47.18215391139493
+  },
+  {
+    "id": 830,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 36.555494889657226
+  },
+  {
+    "id": 831,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 40.81348053515802
+  },
+  {
+    "id": 832,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 39.95859233247932
+  },
+  {
+    "id": 833,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 42.32202434895871
+  },
+  {
+    "id": 834,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 49.65315112613219
+  },
+  {
+    "id": 835,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 52.342147325365204
+  },
+  {
+    "id": 836,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 65.50500492814076
+  },
+  {
+    "id": 837,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 40.016459592612094
+  },
+  {
+    "id": 838,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 59.843223984765835
+  },
+  {
+    "id": 839,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 47.86011155774491
+  },
+  {
+    "id": 840,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 49.50536290347567
+  },
+  {
+    "id": 841,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 56.74819492166604
+  },
+  {
+    "id": 842,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 38.772779784377015
+  },
+  {
+    "id": 843,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 53.82409746184051
+  },
+  {
+    "id": 844,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 51.66452208213056
+  },
+  {
+    "id": 845,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 54.92451264008149
+  },
+  {
+    "id": 846,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 52.89168643907818
+  },
+  {
+    "id": 847,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 74.55300139910895
+  },
+  {
+    "id": 848,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 43.62260015748684
+  },
+  {
+    "id": 849,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 44.690030449981826
+  },
+  {
+    "id": 850,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 43.76859473575236
+  },
+  {
+    "id": 851,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 44.44522880839745
+  },
+  {
+    "id": 852,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 43.62612872693482
+  },
+  {
+    "id": 853,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 61.89016531107552
+  },
+  {
+    "id": 854,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 64.20504247989855
+  },
+  {
+    "id": 855,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 44.29253706250524
+  },
+  {
+    "id": 856,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 41.67644426895771
+  },
+  {
+    "id": 857,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 54.71415556386404
+  },
+  {
+    "id": 858,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 44.477769557190285
+  },
+  {
+    "id": 859,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 56.32931817755511
+  },
+  {
+    "id": 860,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 52.029230208513
+  },
+  {
+    "id": 861,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 34.84255885002768
+  },
+  {
+    "id": 862,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 65.47505201330061
+  },
+  {
+    "id": 863,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 67.95877673095522
+  },
+  {
+    "id": 864,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 43.87211309515614
+  },
+  {
+    "id": 865,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 46.122984400640156
+  },
+  {
+    "id": 866,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 52.85865390724905
+  },
+  {
+    "id": 867,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 53.34456789987025
+  },
+  {
+    "id": 868,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 56.5854427267283
+  },
+  {
+    "id": 869,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 70.1020453876635
+  },
+  {
+    "id": 870,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 48.2305277250595
+  },
+  {
+    "id": 871,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 42.01702755461546
+  },
+  {
+    "id": 872,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 36.20680771985473
+  },
+  {
+    "id": 873,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 42.69069960058081
+  },
+  {
+    "id": 874,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 49.66873027126203
+  },
+  {
+    "id": 875,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 67.94557863517788
+  },
+  {
+    "id": 876,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 44.823887009638284
+  },
+  {
+    "id": 877,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 52.237879516388986
+  },
+  {
+    "id": 878,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 49.83577103927248
+  },
+  {
+    "id": 879,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 61.88393273448084
+  },
+  {
+    "id": 880,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 75.26932425873622
+  },
+  {
+    "id": 881,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 44.69131227079679
+  },
+  {
+    "id": 882,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 45.10560557481778
+  },
+  {
+    "id": 883,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 60.44160877069072
+  },
+  {
+    "id": 884,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 56.81891489626312
+  },
+  {
+    "id": 885,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 68.46707325736034
+  },
+  {
+    "id": 886,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 55.839281853259635
+  },
+  {
+    "id": 887,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 46.40707909212941
+  },
+  {
+    "id": 888,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 55.90654830692309
+  },
+  {
+    "id": 889,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 61.087035805829075
+  },
+  {
+    "id": 890,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 513.808715313363
+  },
+  {
+    "id": 891,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 55.07274031107298
+  },
+  {
+    "id": 892,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 60.666746895891535
+  },
+  {
+    "id": 893,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 61.692955904456724
+  },
+  {
+    "id": 894,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 63.82158991037527
+  },
+  {
+    "id": 895,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 56.48709887589643
+  },
+  {
+    "id": 896,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 48.328819196831454
+  },
+  {
+    "id": 897,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 51.46713686433323
+  },
+  {
+    "id": 898,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 62.06508966508357
+  },
+  {
+    "id": 899,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 41.83064329012764
+  },
+  {
+    "id": 900,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 53.686733088729014
+  },
+  {
+    "id": 901,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 46.06661187672639
+  },
+  {
+    "id": 902,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 50.28744822934817
+  },
+  {
+    "id": 903,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 62.78451862607299
+  },
+  {
+    "id": 904,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 51.910990680199035
+  },
+  {
+    "id": 905,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 50.46436548156149
+  },
+  {
+    "id": 906,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 36.40143859020081
+  },
+  {
+    "id": 907,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 57.46253566027221
+  },
+  {
+    "id": 908,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 56.45484181141075
+  },
+  {
+    "id": 909,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 71.6325472330546
+  },
+  {
+    "id": 910,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 46.92221765046999
+  },
+  {
+    "id": 911,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 52.19150327663939
+  },
+  {
+    "id": 912,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 52.49383683710755
+  },
+  {
+    "id": 913,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 65.77453279763475
+  },
+  {
+    "id": 914,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 49.047044676130476
+  },
+  {
+    "id": 915,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 52.790215257703395
+  },
+  {
+    "id": 916,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 56.078965097165394
+  },
+  {
+    "id": 917,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 51.86609123156358
+  },
+  {
+    "id": 918,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 45.535663854494715
+  },
+  {
+    "id": 919,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 51.94089992898308
+  },
+  {
+    "id": 920,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 60.73631749859772
+  },
+  {
+    "id": 921,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xghi",
+    "receiver": "0xabc",
+    "value": 39.7348470058894
+  },
+  {
+    "id": 922,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 51.32969674146876
+  },
+  {
+    "id": 923,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 42.99879185060827
+  },
+  {
+    "id": 924,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 61.950466289248425
+  },
+  {
+    "id": 925,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 34.76813095216225
+  },
+  {
+    "id": 926,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 44.410781527284115
+  },
+  {
+    "id": 927,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 53.772118750645205
+  },
+  {
+    "id": 928,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 65.65524029234341
+  },
+  {
+    "id": 929,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 49.34249738927012
+  },
+  {
+    "id": 930,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 44.44800473306802
+  },
+  {
+    "id": 931,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 68.8115706944059
+  },
+  {
+    "id": 932,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 35.51986099583756
+  },
+  {
+    "id": 933,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 28.011940433799182
+  },
+  {
+    "id": 934,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 54.40014450053332
+  },
+  {
+    "id": 935,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 44.97945775647389
+  },
+  {
+    "id": 936,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 39.787671828692865
+  },
+  {
+    "id": 937,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 57.08356447299353
+  },
+  {
+    "id": 938,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 52.43800713771199
+  },
+  {
+    "id": 939,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 44.359213692632714
+  },
+  {
+    "id": 940,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 37.19695601329106
+  },
+  {
+    "id": 941,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 58.724573282801444
+  },
+  {
+    "id": 942,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 56.50201177958661
+  },
+  {
+    "id": 943,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 49.00824136220617
+  },
+  {
+    "id": 944,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 68.46636996047665
+  },
+  {
+    "id": 945,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 39.29915233673847
+  },
+  {
+    "id": 946,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 34.74474829075261
+  },
+  {
+    "id": 947,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 43.080919301187556
+  },
+  {
+    "id": 948,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 49.54413983644502
+  },
+  {
+    "id": 949,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 52.43339449322692
+  },
+  {
+    "id": 950,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 47.5876394214367
+  },
+  {
+    "id": 951,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 53.520553965142966
+  },
+  {
+    "id": 952,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xdef",
+    "receiver": "0xdef",
+    "value": 37.48460575809556
+  },
+  {
+    "id": 953,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 64.4376460407326
+  },
+  {
+    "id": 954,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 49.178488216074314
+  },
+  {
+    "id": 955,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 61.172958315881274
+  },
+  {
+    "id": 956,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 53.42725346377704
+  },
+  {
+    "id": 957,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 54.567532191537836
+  },
+  {
+    "id": 958,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 55.69767280232204
+  },
+  {
+    "id": 959,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 54.47708560017315
+  },
+  {
+    "id": 960,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 56.42722759867544
+  },
+  {
+    "id": 961,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 63.29152530132431
+  },
+  {
+    "id": 962,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 51.9652116970147
+  },
+  {
+    "id": 963,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 57.09003757588512
+  },
+  {
+    "id": 964,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 49.102643057127736
+  },
+  {
+    "id": 965,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 64.40117215449473
+  },
+  {
+    "id": 966,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 43.2360769794073
+  },
+  {
+    "id": 967,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 68.00940432910815
+  },
+  {
+    "id": 968,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 49.59842049355657
+  },
+  {
+    "id": 969,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 35.69224897881952
+  },
+  {
+    "id": 970,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xabc",
+    "receiver": "0xjkl",
+    "value": 51.28104414910789
+  },
+  {
+    "id": 971,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xghi",
+    "receiver": "0xjkl",
+    "value": 43.18948342525119
+  },
+  {
+    "id": 972,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 58.406435489887244
+  },
+  {
+    "id": 973,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 43.47376020697609
+  },
+  {
+    "id": 974,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 45.538165667852205
+  },
+  {
+    "id": 975,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 31.104592690544692
+  },
+  {
+    "id": 976,
+    "timestamp": "2026-11-02T16:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 45.47693680750923
+  },
+  {
+    "id": 977,
+    "timestamp": "2026-11-02T17:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 25.761206733710434
+  },
+  {
+    "id": 978,
+    "timestamp": "2026-11-02T18:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 34.16097176514277
+  },
+  {
+    "id": 979,
+    "timestamp": "2026-11-02T19:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 57.604146561442974
+  },
+  {
+    "id": 980,
+    "timestamp": "2026-11-02T20:00:00",
+    "sender": "0xghi",
+    "receiver": "0xghi",
+    "value": 57.85800158650832
+  },
+  {
+    "id": 981,
+    "timestamp": "2026-11-02T21:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 54.254575617849646
+  },
+  {
+    "id": 982,
+    "timestamp": "2026-11-02T22:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 40.33023856870787
+  },
+  {
+    "id": 983,
+    "timestamp": "2026-11-02T23:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xjkl",
+    "value": 49.5228864385802
+  },
+  {
+    "id": 984,
+    "timestamp": "2026-11-02T00:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 49.963974609094315
+  },
+  {
+    "id": 985,
+    "timestamp": "2026-11-02T01:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 38.416353108074574
+  },
+  {
+    "id": 986,
+    "timestamp": "2026-11-02T02:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 65.0339830176715
+  },
+  {
+    "id": 987,
+    "timestamp": "2026-11-02T03:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 58.77362290575671
+  },
+  {
+    "id": 988,
+    "timestamp": "2026-11-02T04:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xabc",
+    "value": 47.79035826170336
+  },
+  {
+    "id": 989,
+    "timestamp": "2026-11-02T05:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 50.26885838994531
+  },
+  {
+    "id": 990,
+    "timestamp": "2026-11-02T06:00:00",
+    "sender": "0xabc",
+    "receiver": "0xabc",
+    "value": 52.08382807947552
+  },
+  {
+    "id": 991,
+    "timestamp": "2026-11-02T07:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xdef",
+    "value": 29.582651315757094
+  },
+  {
+    "id": 992,
+    "timestamp": "2026-11-02T08:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 47.52822617479403
+  },
+  {
+    "id": 993,
+    "timestamp": "2026-11-02T09:00:00",
+    "sender": "0xjkl",
+    "receiver": "0xghi",
+    "value": 43.180157520022014
+  },
+  {
+    "id": 994,
+    "timestamp": "2026-11-02T10:00:00",
+    "sender": "0xabc",
+    "receiver": "0xdef",
+    "value": 39.983799901050844
+  },
+  {
+    "id": 995,
+    "timestamp": "2026-11-02T11:00:00",
+    "sender": "0xdef",
+    "receiver": "0xjkl",
+    "value": 47.18899707114045
+  },
+  {
+    "id": 996,
+    "timestamp": "2026-11-02T12:00:00",
+    "sender": "0xabc",
+    "receiver": "0xghi",
+    "value": 67.97686526849523
+  },
+  {
+    "id": 997,
+    "timestamp": "2026-11-02T13:00:00",
+    "sender": "0xdef",
+    "receiver": "0xabc",
+    "value": 56.4084286126701
+  },
+  {
+    "id": 998,
+    "timestamp": "2026-11-02T14:00:00",
+    "sender": "0xghi",
+    "receiver": "0xdef",
+    "value": 44.28821010217203
+  },
+  {
+    "id": 999,
+    "timestamp": "2026-11-02T15:00:00",
+    "sender": "0xdef",
+    "receiver": "0xghi",
+    "value": 55.72582781356159
+  }
+]
