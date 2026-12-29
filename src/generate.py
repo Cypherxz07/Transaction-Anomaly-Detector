@@ -11,11 +11,14 @@ def generate_transactions(n, n_outliers):
     addresses = ["0xabc", "0xdef", "0xghi", "0xjkl"]
     transactions = []
     for i, v in enumerate(values):
+        sender = str(np.random.choice(addresses))
+        others = [a for a in addresses if a != sender]
+        receiver = str(np.random.choice(others))
         transaction = {
             "id": i,
             "timestamp": f"2026-11-02T{i % 24:02d}:00:00",
-            "sender": str(np.random.choice(addresses)),
-            "receiver": str(np.random.choice(addresses)),
+            "sender": sender,
+            "receiver": receiver,
             "value": float(v),
         }
         transactions.append(transaction)
